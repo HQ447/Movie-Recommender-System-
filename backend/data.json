@@ -1,0 +1,25 @@
+[
+  { "title": "The Shawshank Redemption", "genre": "Drama" },
+  { "title": "The Godfather", "genre": "Crime" },
+  { "title": "The Dark Knight", "genre": "Action" },
+  { "title": "Pulp Fiction", "genre": "Crime" },
+  { "title": "Forrest Gump", "genre": "Drama" },
+  { "title": "Inception", "genre": "Sci-Fi" },
+  { "title": "Fight Club", "genre": "Drama" },
+  { "title": "The Matrix", "genre": "Sci-Fi" },
+  {
+    "title": "The Lord of the Rings: The Return of the King",
+    "genre": "Fantasy"
+  },
+  { "title": "Interstellar", "genre": "Sci-Fi" },
+  { "title": "Parasite", "genre": "Thriller" },
+  { "title": "Gladiator", "genre": "Action" },
+  { "title": "Titanic", "genre": "Romance" },
+  { "title": "The Silence of the Lambs", "genre": "Thriller" },
+  { "title": "Saving Private Ryan", "genre": "War" },
+  { "title": "Avengers: Endgame", "genre": "Superhero" },
+  { "title": "The Lion King", "genre": "Animation" },
+  { "title": "Whiplash", "genre": "Drama" },
+  { "title": "The Prestige", "genre": "Mystery" },
+  { "title": "Joker", "genre": "Drama" }
+]
